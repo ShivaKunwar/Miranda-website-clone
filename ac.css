@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  .container{
+    height: 120vh;
+    border: 2px solid red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+.first{
+    padding: 12px;
+    cursor: pointer;
+    border: 1px solid black;
+    display: flex;
+}
+.first span{
+    align-items: center;
+    display: flex;
+    font-size: 23px;
+/* letter-spacing:3px ; */
+
+padding-left: 17px;
+padding-right: 17px;
+}
+.box{
+    border: 2px solid green;
+    width: 45vw;
+}
+.text{
+    display: none;
+    padding: 33px;
+}

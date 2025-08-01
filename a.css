@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html {
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    font-family: sans-serif
+}
+body{
+    background-color: #c4bcb3;
+    font-family: Domaine Disp Cond Medium;
+
+    background-color:grey;
+}
+.main{
+}
+
+.page1{
+    position: relative;
+    height: 100vh;
+    background-color: #c4bcb3;
+}
+#nav{
+    /* border: 2px solid black; */
+    height: 6vh;
+    padding:20px 20px ;
+    justify-content: space-between;
+    display: flex;
+    border-bottom: 1px solid black;
+    align-items: center;
+
+}
+.page1 img{
+
+    width: 145px;
+    /* background-color: green; */
+}
+#nav p{
+    /* background-color: red; */
+    font-size: 20px;
+    font-weight: 100;
+}
+.page1 i{
+    /* background-color: blue; */
+   
+}
+
+#elems img{
+    width: 273px;
+}
+.orange{
+    background-color:#b93c12;
+    color: white;
+}
+#elems{
+    margin-top: 44px;
+    display: flex;
+}
+.elem1,.elem2, .elem3{
+    border-right: 1px solid black;
+
+}
+#elems p{
+    margin-top: 12px;
+}
+.elem1{
+
+    margin: 0 34px;
+    /* background-color: red; */
+    width: 844px;
+}
+.image img{
+    transition: all ease 0.4s;
+    margin: 14px;
+    cursor: pointer;
+}
+.image img:hover{
+    width: 300px;
+    transform: scale(1.1);
+    /* scale:1.1; */
+}
+.elem1 h2{
+    /* background-color: red; */
+    font-family: editorial New Light;
+    /* font-family: Domaine Disp Cond Medium; */
+
+}
+.elem1 p{
+    font-family: Domaine Disp Cond Medium;
+
+}
+.elem2{
+    /* background-color: red; */
+    margin-right: 34px;
+    width: 844px;
+}
+.elem2 h1{
+    font-family: editorial New Light;
+
+    /* font-family: vanope; */
+    /* font-family: canope; */
+    font-size: 39px;
+}
+.elem2 p{
+    font-family: Domaine Disp Cond Medium;
+
+    font-size: 29px;
+}
+.elem2 .end{
+
+    /* border: 1px solid red; */
+    /* padding: 12px; */
+    margin-top: 43px;
+}
+.end h3{
+    font-family: Domaine Disp Cond Medium;
+
+    margin: 12px;
+/* background-color: blue; */
+display: inline;
+}
+.elem3{
+    /* background-color: red; */
+    /* margin: 0 24px; */
+    margin-right:32px;
+    width: 844px;
+}
+.elem3 img{
+    margin: 14px;
+    transition: all ease 0.4s;
+    cursor: pointer;
+
+}
+.elem3 h2{
+    font-family: editorial New Light;
+}
+.elem3 img:hover{
+    scale:1.1
+}
+.elem3 p{
+    font-family: Domaine Disp Cond Medium;
+
+}
+.heading h1{
+    text-align: center;
+    color: #c3bcb2;
+    margin: 23px;
+    background-color:#1c1b19 ;
+    font-size:269px ;
+    text-transform: uppercase;
+}
+.page2{
+    /* display: flex; */
+    /* height: 150vh; */
+    background-color: #c4bcb3;
+    
+}
+.page2f{
+    display: flex;
+}
+.page2 .left{
+    /* border:2px solid red; */
+    border-right: 1px solid black;
+
+    width: 35vw;
+    margin-left: 24px;
+    margin-top:34px ;
+    
+}
+.page2 img{
+    margin-left: 34px;
+    width:370px;
+    height: 404px;
+
+}
+.page2>:nth-child(1){
+font-size: 29px;
+margin-left: 34px;
+text-transform: uppercase;
+}
+
+.page2 .right img{
+    width: 644px;
+}
+.right{
+/* border: 2px solid red; */
+    margin: 34px;
+    margin-left: 175px;
+}
+.right-text .right-h1{
+text-transform: uppercase;
+font-size: 48px;
+}
+.big-text{
+    display: flex;
+    /* justify-content: space-between; */
+}
+.big-text img{
+    width: 294px;
+    height: 390px;
+    margin-right: 15px;
+    margin-top: 34px;
+}
+.big-text .b1{
+    height: 300px;
+    background-color: #1c1c1a;
+    color: #c4bdb3;
+    font-size: 254px;
+    text-transform: uppercase;
+    margin-right: 7px;
+    margin-top: 34px;
+
+}
+.next{
+    padding: 22px;
+    width: 1244px;
+    display: flex;
+    background-color: #c4bcb3;
+    margin-top: 0;
+
+}
+.next .secondImg img{
+    width: 299px ;
+    height: 120px;
+}
+.next .first{
+    border-right: 1px solid black;
+    margin: 24px;
+}
+#h1-first{
+    font-size: 64px;
+}
+.first p{
+    font-size: 20px;
+}
+
+
+/* Custom Cursor */
+#cursor {
+  width: 20px;
+  height: 20px;
+  border: 2px solid black;
+  border-radius: 50%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  mix-blend-mode: difference;
+  background-color: white;
+}
